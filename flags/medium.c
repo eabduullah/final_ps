@@ -41,7 +41,6 @@ void	sort_medium(t_all *pswap)
 	int	limit;
 	int	pushed;
 
-	assign_index(&pswap->a);
 	if (is_sorted(&pswap->a) || small_sort(pswap))
 		return ;
 	chunk = ft_sqrt(pswap->a.size);

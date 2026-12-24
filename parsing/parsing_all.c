@@ -27,6 +27,7 @@ int	main_helper_ps(char **av, t_all *pswap)
 		return (0);
 	if (pswap->a.size < 2 || pswap->no_print)
 		return (1);
+	assign_index(&pswap->a);
 	disorder_ps(pswap);
 	call_flags(pswap);
 	if (pswap->bench == 1)

@@ -17,7 +17,6 @@ void	sort_simple(t_all *pswap)
 	int	target;
 	int	position;
 
-	assign_index(&pswap->a);
 	if (is_sorted(&pswap->a))
 		return ;
 	target = 0;

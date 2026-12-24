@@ -69,7 +69,6 @@ void	sort_complex(t_all *pswap)
 {
 	int	max_bits;
 
-	assign_index(&pswap->a);
 	if (is_sorted(&pswap->a) || small_sort(pswap))
 		return ;
 	max_bits = get_max_bits(pswap->a.size - 1);
