@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   bench_ps.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jaboulka <jaboulka@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: eabdulla <eabdulla@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 10:42:05 by jaboulka          #+#    #+#             */
-/*   Updated: 2026/12/18 16:15:15 by jaboulka         ###   ########.fr       */
+/*   Updated: 2026/12/24 12:49:31 by eabdulla         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,16 +64,16 @@ void	bench_ps(t_all *pswap)
 	{
 		putstr_err("Adaptive / ");
 		if (pswap->disorder < 0.2)
-			putstr_err("O(n^2)");
+			putstr_err("O(n²)");
 		else if (pswap->disorder < 0.5)
-			putstr_err("O(n\xE2\x88\x9An)");
+			putstr_err("O(n√n)");
 		else
 			putstr_err("O(n log n)");
 	}
 	else if (pswap->levels == SIMPLE)
-		putstr_err("Simple / O(n^2)");
+		putstr_err("Simple / O(n²)");
 	else if (pswap->levels == MEDIUM)
-		putstr_err("Medium / O(n\xE2\x88\x9An)");
+		putstr_err("Medium / O(n√n)");
 	else
 		putstr_err("Complex / O(n log n)");
 	totale = pswap->op.sa + pswap->op.sb + pswap->op.ss + pswap->op.pa
